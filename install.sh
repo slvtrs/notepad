@@ -21,7 +21,7 @@ cat >> "$RC" <<EOF
 $MARK
 alias notepad="cmux browser open 'file://$FILE'"
 alias sublnotepad="subl '$FILE'"
-alias chromenotepad="open -a 'Google Chrome Beta' '$FILE'"
+alias chromenotepad="'$DIR/open-in-browser.sh'"
 $END
 EOF
 
