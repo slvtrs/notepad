@@ -22,6 +22,7 @@ $MARK
 alias notepad="cmux browser open 'file://$FILE'"
 alias sublnotepad="subl '$FILE'"
 alias chromenotepad="'$DIR/open-in-browser.sh'"
+alias webnotepad="'$DIR/open-in-browser.sh'"
 $END
 EOF
 

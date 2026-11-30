@@ -17,6 +17,7 @@ The install script adds these aliases to `~/.zshrc`:
 | `notepad` | Opens the notepad in a [cmux](https://cmux.dev) browser split |
 | `sublnotepad` | Opens `notepad.html` in Sublime Text (needs the `subl` command) |
 | `chromenotepad` | Opens the notepad in your default web browser |
+| `webnotepad` | Same as `chromenotepad` |
 
 You can run `install.sh` again at any time. It replaces its own block in `~/.zshrc` and doesn't add duplicates. If you clone the repo somewhere else, the aliases point to wherever it is.
 
@@ -26,6 +27,7 @@ To add them by hand instead, put these lines in `~/.zshrc` (change the path if y
 alias notepad="cmux browser open 'file://$HOME/.config/notepad/notepad.html'"
 alias sublnotepad="subl '$HOME/.config/notepad/notepad.html'"
 alias chromenotepad="$HOME/.config/notepad/open-in-browser.sh"
+alias webnotepad="$HOME/.config/notepad/open-in-browser.sh"
 ```
 
 You can also open `notepad.html` directly in any browser.
